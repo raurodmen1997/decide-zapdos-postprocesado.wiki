@@ -29,10 +29,9 @@ Las incidencias son etiquetadas de la siguiente forma, con el fin de identificar
 
 Todos los commits realizados en el proyecto decide deberán seguir un formato acordado por consenso entre los miembros del grupo. Debe cumplir con la siguiente plantilla:
 
-\==============================================================================   
-\[TAG] - [#NN] - TITULO  
-Cuerpo  
-\==============================================================================  
+> **[TAG] - [#NN] - TITULO**   
+> **Cuerpo**  
+  
 TAGS: FEAT, FIX, TEST, DOC, SYTLE, REFACTOR, REVIEW  
 \#NN: numero de la incidencia (issue) que se trata en este commit  
 TITULO en mayúsculas de no mas de 50 caracteres  
