@@ -1,4 +1,4 @@
-Proceso de integración utilizado
+### Proceso de integración utilizado
 
 Los integrantes del grupo decide-zapdos trabajan en forks del repositorio principal de EGCETSII y a partir de ahi, cada grupo trabaja con sus propias ramas 
 
