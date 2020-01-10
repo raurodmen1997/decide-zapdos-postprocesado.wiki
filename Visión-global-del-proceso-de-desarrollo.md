@@ -24,8 +24,6 @@ expected_result = [
 
 Una vez simulados los datos de entrada y de salida es importante conocer sobre lo que se trabaja,habrá que sumar la dificultad entonces de que posiblemente sea necesario hacer un método auxiliar, como en el método de Hare, que se usa  junto a un método auxiliar que tiene en cuenta los resiudos para la reparticion de los escaños:
 
-   # Segunda repatición teniendo en cuenta el nº de escaños 
-    # aún sin repartir y los votos residuos
     def residueDistribution(self, initalDist, numSeats):
         distSeats = 0
         n = 0
