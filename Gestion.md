@@ -101,7 +101,7 @@ versiónes utilizar.
           django-nose==1.4.6        
           jsonnet==0.12.1        
 
-Una vez configurado se realizara el siguiente comando para aplicar los cambios. 
+Una vez configurado se realizara el siguiente comando para aplicar los cambios.     
 `git push heroku master`          
 
 Para la automatización de los despliegue se utilizara Travis CI. Esta herramienta permite configurar el despliegue de
