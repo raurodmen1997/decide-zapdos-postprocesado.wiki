@@ -6,6 +6,8 @@ Una vez terminado de integrar la issue en la rama, se pide un pull request desde
 
 En el pull request o el commit aparece un apartado que indica qué tests ha pasado y cuáles no. Si pasa todos los test, se realiza un build en travis para desplegar el proyecto en heroku.
 
+Tambien tenemos en cuenta que tengamos un formato comun de entrada de cara a la integración con votacion y un concenso tambien del de salida para la integracion con visualizacion (partidos, votos y escaños obtenidos)
+
 
 ### Herramientas utilizadas 
 
