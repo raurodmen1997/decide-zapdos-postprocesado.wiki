@@ -1,0 +1,12 @@
+## Conclusiones
+Creemos que ha sido un trabajo interesante en el que hemos estado en diferentes situaciones de las cuales hemos tenido que evaluar y tomar decisiones por nosotros mismos. Además gracias a este trabajo podemos sacar unas conclusiones en claro como:
+- **Trabajo en equipo:** es uno de los aspectos más importante en el proyecto. Aparte de la coordinación con otros equipos, no debes olvidarte de la coordinación con tu propio equipo. Todos dentro del equipo deben tener una forma definida de trabajo y unas políticas, además de tener una comunicación activa para conocer el estado de las actividades de los otros miembros. 
+- **Coordinación con otros equipos:** era uno de los aspectos importante de este proyecto ya que necesitabas estar en continua comunicación con los encargados de los otros módulos para poder integrarse más adelante. Además debes ponerte de acuerdo con los otros grupos sobre el como vais a trabajar.
+- **Trabajar con código de terceras personas:** práctica más que habitual en la vida laboral ya que pocas veces se trabaja con código que tu mismo has generado si no con el que las empresas te proporcionan por lo que al principio tienes que pararte un poco para conocer el código sobre el que trabajaras y eso te demora algo de tiempo.
+- **Aprendizaje sobre nuevas tecnologías:** gracias a este proyecto también hemos aprendido conocimientos sobre tecnologías como Travis, GitHub o Haroku, las cuales pueden ser de gran utilidad un futuro.
+- **No solo el desarrollo es importante:** la mayoría de nosotros tenemos la creencia equivocada de que lo que verdaderamente importa en un proyecto es el código generado para su desarrollo dejando a un lado aspectos tan importantes como pueden ser la gestión de incidencias, todas las pruebas realizadas a ese código, la planificación, etc.
+
+## Trabajo futuro
+De cara a propuestas para futuros proyectos, en el módulo de post-procesado sería interesante que visualización pudiera ser capaz de mostrar la votación de acorde a todos los tipos de votación implementados a si el usuario podría ver como afecta a su votación la elección del método de procesado que eligiera.
+
+Otra propuesta sería intentar realizar otros tipos de votaciones para que se implementaran otros métodos de recuento que no sean siempre enfocados a elecciones o partidos o intentar que cada año no se implementaran siempre los mismos métodos de recuento para que así hubiera un poco más de variedad cada año.
