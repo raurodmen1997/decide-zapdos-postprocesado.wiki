@@ -1,4 +1,4 @@
-# Gestion de Incidencias
+# Gestión de Incidencias
 
 Las incidencias, tanto internas como externas, se crean con el consentimiento y en reunión presencial u online de
 todos los miembros del equipo.
