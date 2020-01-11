@@ -26,6 +26,8 @@ Las incidencias son etiquetadas de la siguiente forma, con el fin de identificar
 - **[Wont Fix]** : Establece que una incidencia, normalmente marcada con 'Bug', debe ser considerada como "inarreglable", ya
 		sea por falta de conocimientos y/o incapacidad de encontrar solución con ayuda externa, o cuya
 		solución puede llevar demasiado tiempo y esfuerzo, y es preferible buscar una alternativa.
+- **[Refactor]** : Establece la necesidad de rehacer o modificar algo con el fin de arreglar problemas, mejorar las
+características actuales o añadir características necesarias.
 
 Todos los commits realizados en el proyecto decide deberán seguir un formato acordado por consenso entre los miembros del grupo. Debe cumplir con la siguiente plantilla:
 
