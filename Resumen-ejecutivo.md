@@ -4,7 +4,7 @@
 | :------- | :------: | -----: | -----: | :------- | :------: | -----: |
 | [de Paz Galán, Francisco](https://github.com/raurodmen1997/decide-zapdos-postprocesado/tree/frapazgal-postproc)   | X       | X   | X   | X   | X       | X   |
 | [Fernández Jiménez, Gonzalo](https://github.com/raurodmen1997/decide-zapdos-postprocesado/tree/gonferjim-postproc)   | X     | X | X   | X     | X |  X   |
-| [Lorca Brenes, Cristian](https://github.com/raurodmen1997/decide-zapdos-postprocesado/tree/crilorbre-postproc)   | X     | X | 183   | 6     | 8 | X   |
+| [Lorca Brenes, Cristian](https://github.com/raurodmen1997/decide-zapdos-postprocesado/tree/crilorbre-postproc)   | X     | 8 | 183   | 6     | 8 | X   |
 | [Marín Chaves, Francisco Javier](https://github.com/raurodmen1997/decide-zapdos-postprocesado/tree/framarcha-postproc)  | X     | X | X   | X    | X | X   |
 | [Rodríguez Méndez, Raúl](https://github.com/raurodmen1997/decide-zapdos-postprocesado/tree/raurodmen-postproc)   | X     | X | X   | X     | X |  X   |
 | **TOTAL**  | X     | X | X   | X     | X |  X   |
