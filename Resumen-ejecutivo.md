@@ -5,7 +5,7 @@
 | [de Paz Galán, Francisco](https://github.com/raurodmen1997/decide-zapdos-postprocesado/tree/frapazgal-postproc)   | X       | X   | X   | X   | X       | X   |
 | [Fernández Jiménez, Gonzalo](https://github.com/raurodmen1997/decide-zapdos-postprocesado/tree/gonferjim-postproc)   | X     | X | X   | X     | X |  X   |
 | [Lorca Brenes, Cristian](https://github.com/raurodmen1997/decide-zapdos-postprocesado/tree/crilorbre-postproc)   | X     | 7 | 183   | 6     | 8 | Implementado el método de recuento "Cociente Ímperiali".   |
-| [Marín Chaves, Francisco Javier](https://github.com/raurodmen1997/decide-zapdos-postprocesado/tree/framarcha-postproc)  | X     | X | X   | X    | X | X   |
+| [Marín Chaves, Francisco Javier](https://github.com/raurodmen1997/decide-zapdos-postprocesado/tree/framarcha-postproc)  | X     | 5 | X   | 3    | X | Implementando el método de recuento "Ley D'Hondt" |
 | [Rodríguez Méndez, Raúl](https://github.com/raurodmen1997/decide-zapdos-postprocesado/tree/raurodmen-postproc)   | X     | 15 | X   | 4     | X |  X   |
 | **TOTAL**  | X     | X | X   | X     | X |  X   |
 
