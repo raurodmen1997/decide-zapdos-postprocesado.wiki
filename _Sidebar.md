@@ -8,6 +8,7 @@
 #### [Gestión del código fuente](Gestión-del-código-fuente)    
 #### [Gestión de la construcción e integración continua](Gestión-de-la-construcción-e-integración-continua)     
 #### [Gestión de liberaciones, despliegue y entregas](Gestión-de-liberaciones,-despliegue-y-entregas)      
-#### [Conclusiones y trabajo futuro](Conclusiones-y-trabajo-futuro)          
+#### [Conclusiones y trabajo futuro](Conclusiones-y-trabajo-futuro)     
+#### [Ejercicio de propuesta de cambio](Ejercicio-de-propuesta-de-cambio)     
 
   
