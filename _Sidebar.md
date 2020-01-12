@@ -1,4 +1,4 @@
-[Portada](Portada)   
+[Portada](Prueba)   
   
 [Diario de Equipo](Diario de Equipo)     
       
