@@ -17,6 +17,6 @@
 
 ## Enlaces de interés
 
- - [Repositorio de código](https://github.com/raurodmen1997/decide)
+ - [Repositorio de código](https://github.com/raurodmen1997/decide-zapdos-postprocesado)
  - [Diario de equipo](https://github.com/raurodmen1997/decide-zapdos-postprocesado/wiki/Diario-de-Equipo)
  - [Sistema Zapdos-Postprocesado desplegado](https://decide-post-proc-1920.herokuapp.com/)
