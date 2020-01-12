@@ -16,11 +16,11 @@
 
 ## Resumen del total de reuniones del equipo
 
- - Total de reuniones:
- - Total de reuniones presenciales:
- - Total de reuniones virtuales: 
- - Total de tiempo empleado en reuniones presenciales: 
- - Total de tiempo empleado en reuniones virtuales: 
+ - Total de reuniones: **17**
+ - Total de reuniones presenciales: **3**
+ - Total de reuniones virtuales: **14**
+ - Total de tiempo empleado en reuniones presenciales: **1h15'**
+ - Total de tiempo empleado en reuniones virtuales: **20h15'**
  
 ## Actas de las reuniones
 
