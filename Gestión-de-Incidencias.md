@@ -68,6 +68,6 @@ el visto bueno.
 ------
 A continuación se mostrarán enlaces a distintas incidencias en las que se han seguido lo anterior explicado:
 
-- Incidencia general de una Feature: https://github.com/raurodmen1997/decide/issues/9
-- Incidencia de un commit: https://github.com/raurodmen1997/decide/commit/ad5cd6b0311c635cb878e72ea8a25491ad45eee7
-- Incidencia de un pull-request: https://github.com/raurodmen1997/decide/pull/18
+- Incidencia general de una Feature: https://github.com/raurodmen1997/decide-zapdos-postprocesado/issues/9
+- Incidencia de un commit: https://github.com/raurodmen1997/decide-zapdos-postprocesado/commit/ad5cd6b0311c635cb878e72ea8a25491ad45eee7
+- Incidencia de un pull-request: https://github.com/raurodmen1997/decide-zapdos-postprocesado/pull/18
