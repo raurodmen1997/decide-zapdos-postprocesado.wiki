@@ -9,11 +9,11 @@
 
 ## Miembros del equipo y grado de implicación
 
- - [de Paz Galán, Francisco](https://github.com/FraPazGal): **X.XX**
- - [Fernández Jiménez, Gonzalo](https://github.com/gonferjim): **-0.3**
- - [Lorca Brenes, Cristian](https://github.com/crilorbre): **X.XX**
- - [Marín Chaves, Francisco Javier](https://github.com/javimarinc96): **X.XX**
- - [Rodríguez Méndez, Raúl](https://github.com/raurodmen1997): **X.XX**
+ - [de Paz Galán, Francisco](https://github.com/FraPazGal): **5**
+ - [Fernández Jiménez, Gonzalo](https://github.com/gonferjim): **5**
+ - [Lorca Brenes, Cristian](https://github.com/crilorbre): **5**
+ - [Marín Chaves, Francisco Javier](https://github.com/javimarinc96): **5**
+ - [Rodríguez Méndez, Raúl](https://github.com/raurodmen1997): **5**
 
 ## Enlaces de interés
 
