@@ -6,7 +6,7 @@
 | [Fernández Jiménez, Gonzalo](https://github.com/raurodmen1997/decide-zapdos-postprocesado/tree/gonferjim-postproc)   | X     | X | X   | X     | X |  X   |
 | [Lorca Brenes, Cristian](https://github.com/raurodmen1997/decide-zapdos-postprocesado/tree/crilorbre-postproc)   | X     | 7 | 183   | 6     | 8 | X   |
 | [Marín Chaves, Francisco Javier](https://github.com/raurodmen1997/decide-zapdos-postprocesado/tree/framarcha-postproc)  | X     | X | X   | X    | X | X   |
-| [Rodríguez Méndez, Raúl](https://github.com/raurodmen1997/decide-zapdos-postprocesado/tree/raurodmen-postproc)   | X     | 15 | X   | X     | X |  X   |
+| [Rodríguez Méndez, Raúl](https://github.com/raurodmen1997/decide-zapdos-postprocesado/tree/raurodmen-postproc)   | X     | 15 | X   | 4     | X |  X   |
 | **TOTAL**  | X     | X | X   | X     | X |  X   |
 
 # Integración con otros equipos
