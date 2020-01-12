@@ -278,6 +278,21 @@
 	 - Lorca Brenes, Cristian
 	 - Marín Chaves, Francisco Javier
 	 - Rodríguez Méndez, Raúl
- - **Duración:**
+ - **Duración:** 1h45'
  - **Acuerdos tomados:** 
-	- *Acuerdo 2020-02-01*: 
+	- *Acuerdo 2020-02-01*: se decide aplazar la integración con otros módulos para el M4 debido a la falta de comunicación.
+
+***
+
+***ACTA 2020-03***
+
+ - **Fecha de reunión:** 12-01-2020 
+ - **Evento:** Preparación del M3
+ - **Participantes:**
+	 - de Paz Galán, Francisco
+	 - Fernández Jiménez, Gonzalo
+	 - Lorca Brenes, Cristian
+	 - Marín Chaves, Francisco Javier
+	 - Rodríguez Méndez, Raúl
+ - **Duración:** 2h15'
+ - **Acuerdos tomados:** No procede
