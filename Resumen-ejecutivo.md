@@ -10,6 +10,6 @@
 | **TOTAL**  | 194.75     | 48 | 784   | 24     | 33 |     |
 
 # Integración con otros equipos
-El módulo de post-procesado tenía intención de integrarse con los módulos de votación y visualización donde se apalabró que iba a ser posible la integración por ambas partes. El resultado fue la imposibilidad de de integración por parte de los módulo de votación y visualización debido a la falta de comunicación e información.
+El módulo de post-procesado tenía intención de integrarse con los módulos de votación y visualización donde se apalabró que iba a ser posible la integración por ambas partes. El resultado fue la imposibilidad de integración por parte de los módulo de votación y visualización debido a la falta de comunicación e información.
 
 El módulo de post-procesado, viendo la poca disposición de dichos módulos, realizó funcionalidad que no tenía asignada, como por ejemplo, la adición de un nuevo parámetro que representará el número total de escaños disponibles, tarea que el módulo de post-procesado insistió en que se realizará.
