@@ -1,4 +1,4 @@
-# Ejercicio de propuesta de cambio.
+# Ejercicio de propuesta de cambio
 En este apartado vamos a analizar una propuesta real de cambio en nuestro proyecto. Se explicará todo el proceso llevado a cabo para solucionar un error en uno de los métodos implementados de post-procesado. Se detecta el error al introducir la linea de comando **python3 manage.py test postproc**:
 
  - En primer lugar crearemos una *issue* con el título *Corrección en la implementación del método de post-procesado* y le añadimos las etiquetas BUG. Se le asignará la issue a uno de los integrantes del equipo.
