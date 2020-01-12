@@ -2,10 +2,10 @@
 
 | Miembros del equipo| Horas | Commits | LoC | Test | Issues | Incremento |
 | :------- | :------: | -----: | -----: | :------- | :------: | -----: |
-| [de Paz Galán, Francisco](https://github.com/raurodmen1997/decide/tree/frapazgal-postproc)   | X       | X   | X   | X   | X       | X   |
-| [Fernández Jiménez, Gonzalo](https://github.com/raurodmen1997/decide/tree/gonferjim-postproc)   | X     | X | X   | X     | X |  X   |
-| [Lorca Brenes, Cristian](https://github.com/raurodmen1997/decide/tree/crilorbre-postproc)   | X     | X | X   | X     | X | X   |
-| [Marín Chaves, Francisco Javier](https://github.com/raurodmen1997/decide/tree/framarcha-postproc)  | X     | X | X   | X    | X | X   |
-| [Rodríguez Méndez, Raúl](https://github.com/raurodmen1997/decide/tree/raurodmen-postproc)   | X     | X | X   | X     | X |  X   |
+| [de Paz Galán, Francisco](https://github.com/raurodmen1997/decide-zapdos-postprocesado/tree/frapazgal-postproc)   | X       | X   | X   | X   | X       | X   |
+| [Fernández Jiménez, Gonzalo](https://github.com/raurodmen1997/decide-zapdos-postprocesado/tree/gonferjim-postproc)   | X     | X | X   | X     | X |  X   |
+| [Lorca Brenes, Cristian](https://github.com/raurodmen1997/decide-zapdos-postprocesado/tree/crilorbre-postproc)   | X     | X | X   | X     | X | X   |
+| [Marín Chaves, Francisco Javier](https://github.com/raurodmen1997/decide-zapdos-postprocesado/tree/framarcha-postproc)  | X     | X | X   | X    | X | X   |
+| [Rodríguez Méndez, Raúl](https://github.com/raurodmen1997/decide-zapdos-postprocesado/tree/raurodmen-postproc)   | X     | X | X   | X     | X |  X   |
 
 # Integración con otros equipos
